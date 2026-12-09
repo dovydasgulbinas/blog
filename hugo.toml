@@ -123,6 +123,12 @@ timeZone = "Europe/Vilnius"
     "https://www.linkedin.com/in/dovydas-gulbinas-b09126104/",
   ]
 
+  # My company: linked from the home intro, llms.txt and the JSON-LD (Organization, founder = me).
+  [params.company]
+    name = "AFarm"
+    url = "https://afarm.lt/"
+    description = "CI/CD and AI-assisted delivery"
+
   # One entry per Category: tag colour (palette token) and the Ramp its images are dithered to.
   [params.categories.python]
     color = "green"
