@@ -7,6 +7,8 @@
 > {{ site.Params.description }}
 
 Personal site of {{ site.Params.author }}: blog posts, small browser tools, music and a résumé.
+{{ with site.Params.company }}{{ site.Params.author }} is the founder of {{ .name }} ({{ .url }}), {{ .description }}.
+{{ end -}}
 Every page also has a Markdown copy: add `index.md` to its URL (links below already point to it).
 The full text of every blog post is in one file: {{ "llms-full.txt" | absURL }}
 

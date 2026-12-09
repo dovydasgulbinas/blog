@@ -14,6 +14,9 @@
   (dict "@type" "Person" "@id" $personID "name" site.Params.author "url" $home "sameAs" $sameAs)
   (dict "@type" "WebSite" "@id" $websiteID "url" $home "name" site.Title "description" site.Params.description "inLanguage" site.Language.Locale "publisher" $person)
 }}
+{{- with site.Params.company }}
+  {{- $graph = $graph | append (dict "@type" "Organization" "@id" (print .url "#organization") "name" .name "url" .url "description" .description "founder" $person) }}
+{{- end }}
 
 {{- if not $p.IsHome }}
   {{- $node := dict "@id" (print $p.Permalink "#page") "url" $p.Permalink "name" $p.Title "inLanguage" site.Language.Locale "isPartOf" $website }}

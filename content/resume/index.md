@@ -16,6 +16,11 @@ Working as a sub-contractor for:
 - [*Sanitex*](https://sanitex.eu/) Logistics company with specialization of forming UBL documents
 
 
+➤ **Founder** - *[AFarm](https://afarm.lt/) (May 2024 - present)*
+
+CI/CD and AI-assisted delivery: automated path from merged code to production, AI in testing and pull-request review, security patching.
+
+
 ➤ **Senior Back-end Engineer II** - *[Tromzo](https://tromzo.com/) (Oct 2023 - July 2024)*
 
 Worked at a cyber security start-up, specializing in vulnerability aggregation,of large datasets (Django, GraphQL, MySQL).

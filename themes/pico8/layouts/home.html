@@ -5,6 +5,9 @@
       <span class="meta">{{ site.Params.tagline }}</span>
       <h1>{{ replace site.Params.author " " "<br>" | safeHTML }}<span class="caret" aria-hidden="true"></span></h1>
       <p>{{ site.Params.intro }}</p>
+      {{- with site.Params.company }}
+      <p>Founder of <a href="{{ .url }}">{{ .name }}: {{ .description }}</a>.</p>
+      {{- end }}
       <div class="hero__actions">
         <a class="btn btn--primary px-drop" href="{{ "blog/" | relURL }}">Read the blog</a>
         <a class="btn btn--ghost px" href="{{ "resume/" | relURL }}">Résumé</a>
