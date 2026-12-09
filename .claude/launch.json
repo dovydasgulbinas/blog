@@ -3,7 +3,8 @@
   "configurations": [
     {
       "name": "hugo",
-      "url": "http://localhost:1313",
+      "runtimeExecutable": "/nix/var/nix/profiles/default/bin/nix",
+      "runtimeArgs": ["develop", "-c", "hugo", "server", "--buildDrafts", "--disableFastRender"],
       "port": 1313
     }
   ]
