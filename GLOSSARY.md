@@ -10,6 +10,8 @@
 
 **Song**: a published audio track with a cover image, listed on the Music page.
 
+**Now listening**: the box beside the Music title that shows the track I play right now, or played last, from ListenBrainz. Not a Song.
+
 **Ramp**: one of five named four-colour sets (night, ember, copper, sea, moss) drawn from the 16-colour palette. Every photo shown on the site is reduced to one Ramp.
 
 **Palette**: the fixed 16 PICO-8 colours. Nothing on the site uses a colour outside it.

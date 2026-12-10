@@ -1,0 +1,28 @@
+{{- /*
+  Now listening: the track I play right now (or played last), from ListenBrainz.
+  Server HTML is the no-JS state: a link to the profile. js/now-listening.js fills in the rest. See docs/adr/0002.
+*/}}
+{{- with site.Params.listenbrainzUser }}
+<section class="listening px" aria-labelledby="listening-title" data-listening data-user="{{ . }}">
+  <div class="listening__head">
+    <h2 id="listening-title" class="listening__label"><span class="listening__dot" aria-hidden="true"></span><span data-listening-label>On my headphones</span></h2>
+    <span class="listening__eq" aria-hidden="true" data-listening-eq hidden><span data-c="blue"></span><span data-c="green"></span><span data-c="white"></span><span data-c="blue"></span></span>
+    <span class="listening__ago" data-listening-ago hidden></span>
+  </div>
+  <p class="listening__fallback" data-listening-fallback>Every track I play is logged in public.</p>
+  <div class="listening__track" data-listening-track hidden>
+    <span class="listening__cover">
+      <canvas class="pixel" width="48" height="48" role="img" aria-label="" data-listening-cover hidden></canvas>
+      <span data-listening-icon>{{ partial "sprite.html" (dict "name" "headphones" "scale" 3) }}</span>
+    </span>
+    <span class="listening__text">
+      <span class="listening__title" data-listening-title></span>
+      <span class="listening__by" data-listening-by></span>
+    </span>
+  </div>
+  <div class="listening__foot">
+    <span data-listening-via hidden></span>
+    <a href="https://listenbrainz.org/user/{{ . }}/">ListenBrainz ▶</a>
+  </div>
+</section>
+{{- end }}
