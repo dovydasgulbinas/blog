@@ -61,7 +61,7 @@ tests/               Playwright tests, run against `public/` served on :3000
 
 - The design source of truth is the "dovydas.xyz — PICO-8 redesign" canvas. Its rules: 16 PICO-8 colours only, no `rgba()`/opacity/blur/gradients, hard 4px offsets, ordered dither for "in between".
 - Colours live as CSS custom properties in `assets/css/tokens.css` (`--c0`…`--c15` plus role names). Never write a hex value anywhere else.
-- Fonts are self-hosted woff2 in `static/fonts/` (Pixelify Sans display, Silkscreen labels, VT323 body/code). No third-party requests from pages, with one exception: the Cloudflare Web Analytics beacon (`partials/analytics.html`, cookie-free, only on dovydas.xyz itself).
+- Fonts are self-hosted woff2 in `static/fonts/` (Pixelify Sans display, Silkscreen labels, VT323 body/code). No third-party requests from pages, with these exceptions: the Cloudflare Web Analytics beacon (`partials/analytics.html`, cookie-free, only on dovydas.xyz itself) and, on `/music/` only, the Now listening widget's calls to ListenBrainz and Cover Art Archive ([ADR 0002](docs/adr/0002-now-listening-calls-listenbrainz.md)).
 - CSS and JS go through Hugo Pipes (`resources.Get` → `minify` → `fingerprint`), linked with `integrity`. No npm build step, no frameworks.
 - JS is progressive enhancement only: every page must read and navigate with JS off.
 - Forms use the design-book primitives in `assets/css/forms.css`: `.form`/`.form-row`/`.form-label`/`.form-hint`/`.form-error`, `.field` (set `aria-invalid="true"` for the error state), `.select`, `.cb`, `.rd`, and `.btn-ui` with `--primary`, `--create`, `--secondary`, `--ghost` or `--danger`. Bare `<input>`/`<button>` in Markdown keep the plain prose look.

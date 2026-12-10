@@ -112,6 +112,7 @@ timeZone = "Europe/Vilnius"
   tagline = "Well, you wonder why I always dress in black..."
   intro = "Twenty-something y.o. software engineer located in some Remote location, with a preference to work Remotely. I used to convert coffee to physics equations, but now coffee is converted to source code."
   musicArtist = "hermes33"
+  listenbrainzUser = "ravenravenraven" # Now listening widget on /music/ (docs/adr/0002)
   fediverseCreator = "@dovydas@mastodon.social" # Mastodon shows "by @…" on link previews
   # Cloudflare Web Analytics site token (dash → Analytics & Logs → Web Analytics). Empty = off.
   cloudflareAnalyticsToken = "9f8f5562dfba4c008f722db1a28dc2b8"
@@ -121,6 +122,7 @@ timeZone = "Europe/Vilnius"
   profiles = [
     "https://github.com/dovydasgulbinas",
     "https://www.linkedin.com/in/dovydas-gulbinas-b09126104/",
+    "https://musicbrainz.org/user/ravenravenraven",
   ]
 
   # One entry per Category: tag colour (palette token) and the Ramp its images are dithered to.
@@ -179,6 +181,14 @@ timeZone = "Europe/Vilnius"
     links = [
       { label = "Profile", url = "https://mastodon.social/@dovydas" },
       { label = "Feed", url = "https://mastodon.social/@dovydas.rss" },
+    ]
+  [[params.contacts]]
+    name = "MusicBrainz"
+    note = "ravenravenraven · what I listen to"
+    color = "yellow"
+    links = [
+      { label = "Profile", url = "https://musicbrainz.org/user/ravenravenraven" },
+      { label = "Listens", url = "https://listenbrainz.org/user/ravenravenraven/" },
     ]
   [[params.contacts]]
     name = "E-mail & phone"
