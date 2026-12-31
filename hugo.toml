@@ -108,6 +108,9 @@ timeZone = "Europe/Vilnius"
 
 [params]
   author = "Dovydas Gulbinas"
+  # Résumé facts for agents: llms.txt and the JSON-LD Person (jobTitle, knowsAbout).
+  jobTitle = "Senior Full-stack Engineer, AI-native"
+  knowsAbout = ["Python", "Django", "PostgreSQL", "Celery", "Angular", "TypeScript", "AWS", "CI/CD", "Playwright", "AI-assisted software delivery"]
   description = "Software engineer. Notes on Python, self-hosting, hardware hacks and life in Vilnius."
   tagline = "Well, you wonder why I always dress in black..."
   intro = "Twenty-something y.o. software engineer located in some Remote location, with a preference to work Remotely. I used to convert coffee to physics equations, but now coffee is converted to source code."

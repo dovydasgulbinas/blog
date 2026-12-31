@@ -14,11 +14,14 @@
 {{- with .Params.track }}
 - Audio: {{ (path.Join $.RelPermalink .) | absURL }}
 {{- end }}
+{{- with .Resources.GetMatch "*.pdf" }}
+- PDF: {{ .Permalink }}
+{{- end }}
 {{- if eq .Section "projects" }}
 - Runs in the browser; open the URL above to use it.
 {{- end }}
 
-{{ .RawContent | strings.TrimSpace }}
+{{ .RawContent | replaceRE `(?s)<!--.*?-->\n*` "" | strings.TrimSpace }}
 {{- if eq .Layout "contact" }}{{ range site.Params.contacts }}
 - {{ .name }} ({{ .note }}): {{ range $i, $l := .links }}{{ if $i }}, {{ end }}[{{ $l.label }}]({{ if hasPrefix $l.url "/" }}{{ $l.url | absURL }}{{ else }}{{ $l.url }}{{ end }}){{ end }}
 {{- end }}

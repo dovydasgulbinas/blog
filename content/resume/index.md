@@ -1,18 +1,24 @@
 ---
-description: "Résumé of Dovydas Gulbinas, senior back-end engineer."
+description: "Résumé of Dovydas Gulbinas, senior full-stack engineer (AI-native)."
 title: "Dovydas Gulbinas"
 ---
 
 <!-- <img src="personal-photo.png" alt="me" width="125"> -->
 
-> ▪ [Lithuania (Šiauliai)](https://osm.org/go/0lXArlB--?relation=1714886) or Remote ▪ <dovydas.gulbinas@protonmail.com> ▪ <a href="tel:0037060243562">+37060243562</a> ▪ [GitHub][gh] ▪ [LinkedIn][li] ▪ [Blog][blog]
+> ▪ [Lithuania (Šiauliai)](https://osm.org/go/0lXArlB--?relation=1714886) or Remote ▪ <dovydas.gulbinas@protonmail.com> ▪ [+37060243562](tel:+37060243562) ▪ [GitHub][gh] ▪ [LinkedIn][li] ▪ [Blog][blog]
 
 ## Experience
 
-➤ **Senior Back-end Engineer II** - *[505  HQ](https://505hq.com/) (July 2024 -  present)*
+➤ **Senior Full-stack Engineer, AI-native** - *Various Companies (July 2024 -  present)*
 
-Working as a sub-contractor for:  
-
+- *Recruitment & staffing company* (Aug 2025 - present). Main engineer on a workforce platform that matches temporary workers with shifts. It handles client orders, digital contract signing, time tracking and payroll links across four Baltic and Nordic markets (Django, DRF, Celery, PostgreSQL, Angular, AWS).
+	- Took the system from manual deploys to a tagged release process: Bitbucket Pipelines, migrations run as one-off ECS tasks, hotfix branches, release freezes, prebuilt CI images.
+	- Made production more secure: WAF and load-balancer rules, geo-blocking, limits on sign-in attempts, CloudTrail, IMDSv2, malware scans on S3 uploads, Turnstile captcha.
+	- Kept personal data out of logs, Sentry and session recordings, in line with GDPR.
+	- Designed and shipped a role-based access model for client companies (supervisor, viewer, manager), with its API and UI, in staged releases.
+	- Upgraded old dependencies and removed dead parts: Elasticsearch, unused OAuth backends, abandoned packages. Replaced the social sign-in library with in-house code and moved the frontend from TSLint to ESLint.
+	- Set up daily monitoring with Sentry, CloudWatch and support tickets. Found and fixed root causes in production, including slow queries and database timeouts.
+	- Introduced AI-assisted delivery: automated triage, code review and Playwright evidence videos on every ticket. Wrote 2,700+ commits across the backend and frontend.
 - [*Sanitex*](https://sanitex.eu/) Logistics company with specialization of forming UBL documents
 
 
