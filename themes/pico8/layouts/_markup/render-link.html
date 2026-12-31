@@ -2,6 +2,8 @@
 {{- $href := .Destination }}
 {{- if and (not $u.IsAbs) $u.Path (not (hasPrefix $u.Path "/")) }}
   {{- with .PageInner.Resources.Get $u.Path }}{{ $href = .RelPermalink }}{{ end }}
-{{- end -}}
-<a href="{{ $href }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $u.IsAbs }} rel="noopener"{{ end }}>{{ .Text }}</a>
+{{- end }}
+{{- /* html/template allows only http(s) and mailto; tel: would become #ZgotmplZ. */}}
+{{- if eq $u.Scheme "tel" }}{{ $href = safeURL $href }}{{ end -}}
+<a href="{{ $href }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if in (slice "http" "https") $u.Scheme }} rel="noopener"{{ end }}>{{ .Text }}</a>
 {{- /* chomp */ -}}
